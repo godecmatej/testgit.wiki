@@ -1,1 +1,1 @@
-Dobrodošli!
+Balsamiq Clouth je spletno orodje za oblikovanje uporabniškega vmesnika za ustvarjanje žičnih okvirjev. Uporabimo ga lahko za ustvarjanje digitalnih skic vaše zamisli ali koncepta za aplikacijo ali spletno stran ter za olajšanje razprave in razumevanja, preden se napiše koda.
